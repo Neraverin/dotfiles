@@ -1,0 +1,42 @@
+# Colours and metrics mirror files/wezterm/wezterm.lua, so switching between the
+# two terminals changes nothing visible. The palette below is WezTerm's own
+# default, read from the running binary with wezterm.color.get_default_colors()
+# rather than guessed: its foreground is #b2b2b2, not white, and ansi 4 is
+# #5455cb. Ghostty's own defaults differ (#ffffff on #282c34).
+
+font-family = Hack Nerd Font
+font-size = 15
+
+background-opacity = 0.95
+
+# Initial size in grid cells, the same 167x46 wezterm.lua asks for. Both numbers
+# move with font-size.
+window-width = 167
+window-height = 46
+
+# Left at auto on purpose: GTK draws the frame, which is the reason this host
+# moved off WezTerm. WezTerm draws its own title bar and reports window geometry
+# without it, so mutter logs "Client provided invalid window geometry" and a
+# maximized window overflows the work area, clipping the bottom row.
+window-decoration = auto
+
+background = #000000
+foreground = #b2b2b2
+cursor-color = #52ad70
+
+palette = 0=#000000
+palette = 1=#cc5555
+palette = 2=#55cc55
+palette = 3=#cdcd55
+palette = 4=#5455cb
+palette = 5=#cc55cc
+palette = 6=#7acaca
+palette = 7=#cccccc
+palette = 8=#555555
+palette = 9=#ff5555
+palette = 10=#55ff55
+palette = 11=#ffff55
+palette = 12=#5555ff
+palette = 13=#ff55ff
+palette = 14=#55ffff
+palette = 15=#ffffff

@@ -305,6 +305,11 @@ gui:
             repo_add_once="false"
     packages:
       - claude-desktop
+      # In the Ubuntu archive since 26.04, so no repository is needed. Upstream
+      # publishes prebuilt binaries for macOS only and leaves Linux to distro
+      # maintainers, and Debian carries no ghostty in any suite: on a Debian
+      # desktop this one package reports failed and the rest still install.
+      - ghostty
       - google-chrome-stable
       - wezterm-nightly
 
@@ -361,6 +366,7 @@ gui:
       asset: Hack.zip
 
   files:
+    ~/.config/ghostty/config: files/ghostty/config
     ~/.config/wezterm/wezterm.lua: files/wezterm/wezterm.lua
 
   # DeaDBeeF's ALSA output cannot reach Ubuntu's PipeWire bridge; its PulseAudio
