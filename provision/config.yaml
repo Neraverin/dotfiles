@@ -274,19 +274,6 @@ gui:
         # Fury serves one flat tree: there is no suite or component to name.
         suites: "*"
         components: "*"
-      claude-desktop:
-        # Anthropic publishes one suite for every distribution, so the usual
-        # {codename} template does not apply here.
-        key: https://downloads.claude.ai/claude-desktop/key.asc
-        fingerprint: 31DDDE24DDFAB679F42D7BD2BAA929FF1A7ECACE
-        uri: https://downloads.claude.ai/claude-desktop/apt/stable
-        suites: stable
-        files:
-          # The package's postinst registers this repository a second time as a
-          # one-line .list, and apt then warns about the duplicate on every
-          # update. It reads this file and skips its own registration.
-          /etc/default/claude-desktop: |
-            CLAUDE_DESKTOP_ADD_REPO="false"
       chrome:
         # Google's repository is the only source of Chrome; the distributions
         # carry Chromium at most, and Ubuntu only as a snap. One suite serves
@@ -304,7 +291,6 @@ gui:
           /etc/default/google-chrome: |
             repo_add_once="false"
     packages:
-      - claude-desktop
       # In the Ubuntu archive since 26.04, so no repository is needed. Upstream
       # publishes prebuilt binaries for macOS only and leaves Linux to distro
       # maintainers, and Debian carries no ghostty in any suite: on a Debian
