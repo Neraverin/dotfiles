@@ -1,16 +1,15 @@
-# Colours and metrics mirror files/wezterm/wezterm.lua, so switching between the
-# two terminals changes nothing visible. The palette below is WezTerm's own
-# default, read from the running binary with wezterm.color.get_default_colors()
-# rather than guessed: its foreground is #b2b2b2, not white, and ansi 4 is
-# #5455cb. Ghostty's own defaults differ (#ffffff on #282c34).
+# Colours and metrics are carried over from the WezTerm setup this replaced.
+# The palette below is WezTerm's own default, read from its binary with
+# wezterm.color.get_default_colors() rather than guessed: its foreground is
+# #b2b2b2, not white, and ansi 4 is #5455cb. Ghostty's own defaults differ
+# (#ffffff on #282c34).
 
 font-family = Hack Nerd Font
 font-size = 15
 
 background-opacity = 0.95
 
-# Initial size in grid cells, the same 167x46 wezterm.lua asks for. Both numbers
-# move with font-size.
+# Initial size in grid cells. Both numbers move with font-size.
 window-width = 167
 window-height = 46
 

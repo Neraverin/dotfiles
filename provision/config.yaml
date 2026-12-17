@@ -266,14 +266,6 @@ common:
 gui:
   apt:
     repos:
-      wezterm:
-        # No wezterm in the Ubuntu archive at all, and the nightly channel is
-        # the one followed here, so upstream's own repository is the only source.
-        key: https://apt.fury.io/wez/gpg.key
-        uri: https://apt.fury.io/wez/
-        # Fury serves one flat tree: there is no suite or component to name.
-        suites: "*"
-        components: "*"
       chrome:
         # Google's repository is the only source of Chrome; the distributions
         # carry Chromium at most, and Ubuntu only as a snap. One suite serves
@@ -297,7 +289,6 @@ gui:
       # desktop this one package reports failed and the rest still install.
       - ghostty
       - google-chrome-stable
-      - wezterm-nightly
 
   archive:
     deadbeef:
@@ -353,7 +344,6 @@ gui:
 
   files:
     ~/.config/ghostty/config: files/ghostty/config
-    ~/.config/wezterm/wezterm.lua: files/wezterm/wezterm.lua
 
   # DeaDBeeF's ALSA output cannot reach Ubuntu's PipeWire bridge; its PulseAudio
   # output talks to the pipewire-pulse socket directly. Appended only when the

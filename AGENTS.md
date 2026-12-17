@@ -49,7 +49,7 @@ asset template shows up without downloading anything. `--only <section>` narrows
   a new source section needs both an install path and a removal path keyed off state, and a
   line in `set_aside()` so a run without gui leaves that section's gui entries alone.
 - Two ways to place a dotfile, and the choice matters:
-  - `files` — rewritten on every run. Only for files the application never touches (wezterm,
+  - `files` — rewritten on every run. Only for files the application never touches (ghostty,
     starship).
   - `seeds` — copied once, then left writable and alone. For files the application rewrites
     itself (Codex, Claude). `lines` is the same idea for one key inside a foreign config.
